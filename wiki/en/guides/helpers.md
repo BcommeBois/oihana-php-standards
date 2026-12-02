@@ -71,6 +71,7 @@ $parts = parseLocaleTag('zh-Hant-TW');
 | [`isIso8601Date`](../standards/iso/helpers/isIso8601Date.md) | [`toIso8601Date`](../standards/iso/helpers/toIso8601Date.md) |
 | [`isIso8601Time`](../standards/iso/helpers/isIso8601Time.md) | [`toIso8601Time`](../standards/iso/helpers/toIso8601Time.md) |
 | [`isIso8601DateTime`](../standards/iso/helpers/isIso8601DateTime.md) | [`toIso8601DateTime`](../standards/iso/helpers/toIso8601DateTime.md) |
+| [`isIso8601DateTimeOrDuration`](../standards/iso/helpers/isIso8601DateTimeOrDuration.md) | — |
 | [`isIso8601Duration`](../standards/iso/helpers/isIso8601Duration.md) | [`toIso8601Duration`](../standards/iso/helpers/toIso8601Duration.md) |
 | [`isIso8601Interval`](../standards/iso/helpers/isIso8601Interval.md) | — |
 | [`isIso8601Recurrence`](../standards/iso/helpers/isIso8601Recurrence.md) | — |

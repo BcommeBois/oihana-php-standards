@@ -13,6 +13,7 @@ See the [helpers convention guide](../../../guides/helpers.md) for the general p
 | [`isIso8601Date`](isIso8601Date.md) | Date format `YYYY-MM-DD` (strict or basic) |
 | [`isIso8601Time`](isIso8601Time.md) | Time format `THH:MM:SS[±OFFSET]` |
 | [`isIso8601DateTime`](isIso8601DateTime.md) | Date+time format |
+| [`isIso8601DateTimeOrDuration`](isIso8601DateTimeOrDuration.md) | Date+time **or** duration, for a value of any type |
 | [`isIso8601Duration`](isIso8601Duration.md) | Duration format `P[n]Y[n]M[n]DT[n]H[n]M[n]S` |
 | [`isIso8601Interval`](isIso8601Interval.md) | Bounded interval format |
 | [`isIso8601Recurrence`](isIso8601Recurrence.md) | Recurrence format `R[n]/<interval>` |

@@ -30,6 +30,7 @@
         [
             "src/org/iso/helpers/isIso8601Date.php",
             "src/org/iso/helpers/isIso8601DateTime.php",
+            "src/org/iso/helpers/isIso8601DateTimeOrDuration.php",
             "src/org/iso/helpers/isIso8601Duration.php",
             "src/org/iso/helpers/isIso8601Interval.php",
             "src/org/iso/helpers/isIso8601Recurrence.php",

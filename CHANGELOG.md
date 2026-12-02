@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-02
+
 ### Added
 
 #### ISO 8601 — date and time value objects (`org\iso`)
@@ -15,6 +17,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - `Iso8601Time` — time-of-day with timezone designator; helpers `isIso8601Time` and `toIso8601Time`
 - `Iso8601Interval` — three bounded forms (`<start>/<end>`, `<start>/<duration>`, `<duration>/<end>`) with `contains()` and `overlaps()`; helper `isIso8601Interval`
 - `Iso8601Recurrence` — `R[n]/<interval>` form with a lazy `occurrences()` generator; helper `isIso8601Recurrence`
+- `isIso8601DateTimeOrDuration` — helper telling whether a value of any type is a string holding an ISO 8601 date-time or an ISO 8601 duration, for a field that accepts both an absolute deadline and a relative offset
 
 #### Date and time format catalogs
 - `org\iso\Iso8601Format` — single entry point for ISO 8601 date/time format strings (extended and basic)
