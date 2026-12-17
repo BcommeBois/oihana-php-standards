@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased]
 
+### Changed
+- **Tooling**
+  - Bump the `phpunit/phpunit` dev dependency from `^12` to `^13`, point `phpunit.xml` at the `13.4` schema, and replace the `cacheResult` attribute, deprecated by PHPUnit 13 and removed in 14, with `recordTestRunHistory`. No production code change ; the full suite (400 tests) stays green. PHPUnit 13 requires PHP ≥ 8.4, already the project's minimum.
+
 ## [1.1.0] - 2026-12-02
 
 ### Added
