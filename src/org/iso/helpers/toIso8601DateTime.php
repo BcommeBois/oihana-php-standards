@@ -65,7 +65,7 @@ function toIso8601DateTime( DateTimeInterface $dt , string $precision = TimePrec
         TimePrecision::MILLISECONDS => '.' . substr( $dt->format('u') , 0 , 3 ) ,
         TimePrecision::MICROSECONDS => '.' . $dt->format('u') ,
         default                     => throw new InvalidArgumentException(
-            "Invalid precision: '$precision' (expected one of: " . implode(', ', TimePrecision::enums()) . ')'
+            "Invalid precision: '$precision' (expected one of: " . implode(', ', array_filter( TimePrecision::enums() , is_string(...) ) ) . ')'
         ) ,
     } ;
 

@@ -193,7 +193,7 @@ class Iso8601DateTime
             if ( !TimePrecision::includes( $value ) )
             {
                 throw new InvalidArgumentException(
-                    "Invalid precision: '$value' (expected one of: " . implode(', ', TimePrecision::enums()) . ')'
+                    "Invalid precision: '$value' (expected one of: " . implode(', ', array_filter( TimePrecision::enums() , is_string(...) ) ) . ')'
                 ) ;
             }
             $this->_precision = $value ;

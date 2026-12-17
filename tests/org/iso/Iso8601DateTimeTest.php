@@ -160,6 +160,7 @@ final class Iso8601DateTimeTest extends TestCase
     {
         $dt = new Iso8601DateTime();
         $this->expectException(InvalidArgumentException::class);
+        $this->expectExceptionMessage("Invalid precision: 'nanoseconds' (expected one of: microseconds, milliseconds, seconds)");
         $dt->precision = 'nanoseconds';
     }
 

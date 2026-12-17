@@ -125,6 +125,7 @@ final class ToIso8601DateTimeTest extends TestCase
     {
         $dt = new DateTimeImmutable('2026-05-14 08:15:30', new DateTimeZone('UTC'));
         $this->expectException(InvalidArgumentException::class);
+        $this->expectExceptionMessage("Invalid precision: 'nanoseconds' (expected one of: microseconds, milliseconds, seconds)");
         toIso8601DateTime($dt, 'nanoseconds');
     }
 }
