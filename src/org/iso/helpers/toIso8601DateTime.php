@@ -6,6 +6,8 @@ use DateTimeImmutable;
 use DateTimeInterface;
 use DateTimeZone;
 use InvalidArgumentException;
+
+use oihana\core\date\Timezone;
 use org\iso\TimePrecision;
 
 /**
@@ -54,7 +56,7 @@ function toIso8601DateTime( DateTimeInterface $dt , string $precision = TimePrec
     if ( $zulu )
     {
         $dt = ( $dt instanceof DateTimeImmutable ? $dt : DateTimeImmutable::createFromInterface( $dt ) )
-            ->setTimezone( new DateTimeZone('UTC') ) ;
+            ->setTimezone( new DateTimeZone( Timezone::UTC ) ) ;
     }
 
     $fraction = match ( $precision )

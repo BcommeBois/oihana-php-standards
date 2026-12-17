@@ -8,6 +8,8 @@ use DateTimeZone;
 use Exception;
 use InvalidArgumentException;
 
+use oihana\core\date\Timezone;
+
 use function org\iso\helpers\toIso8601Time;
 
 /**
@@ -154,7 +156,7 @@ class Iso8601Time
             $tzObj = null;
             if ( $tz )
             {
-                $tzObj = ( $tz === self::TIME_ZONE ) ? new DateTimeZone('UTC' ) : new DateTimeZone($tz);
+                $tzObj = ( $tz === self::TIME_ZONE ) ? new DateTimeZone( Timezone::UTC ) : new DateTimeZone($tz);
             }
 
             try

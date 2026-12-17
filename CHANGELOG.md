@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ## [Unreleased]
 
 ### Changed
+- **ISO 8601**
+  - `Iso8601Time` and `toIso8601DateTime()` convert to UTC through `oihana\core\date\Timezone::UTC` (`oihana/php-core`, `bb592af` or later) instead of the raw `'UTC'` identifier. No change of behaviour.
 - **Tooling**
   - Bump the `phpunit/phpunit` dev dependency from `^12` to `^13`, point `phpunit.xml` at the `13.4` schema, and replace the `cacheResult` attribute, deprecated by PHPUnit 13 and removed in 14, with `recordTestRunHistory`. No production code change ; the full suite (400 tests) stays green. PHPUnit 13 requires PHP ≥ 8.4, already the project's minimum.
 
